@@ -1,0 +1,705 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Alfino Jauhar — Full-Stack Software Engineering Portfolio</title>
+  <meta name="description" content="Alfino Jauhar — Full-Stack Web & Systems Software Engineering Internship Portfolio (UNESA S1 Teknik Informatika)." />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <!-- Sticky Minimal Navigation -->
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a href="#top" class="brand">ALFINO JAUHAR <span data-i18n="brand-sub">/ SWE PORTFOLIO</span></a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#education" data-i18n="nav-education">Education</a>
+        <a href="#stack" data-i18n="nav-stack">Stack</a>
+        <a href="#case-studies" data-i18n="nav-cases">Case Studies</a>
+        <a href="#extras" data-i18n="nav-extras">Experience</a>
+        <a href="#contact" data-i18n="nav-contact">Contact</a>
+        <div class="lang-toggle" role="group" aria-label="Language">
+          <button type="button" class="lang-btn active" data-lang="en" aria-pressed="true">EN</button>
+          <button type="button" class="lang-btn" data-lang="id" aria-pressed="false">ID</button>
+        </div>
+        <a href="./assets/portfolio.pdf" download="Alfino-Jauhar-SWE-Portfolio-EN.pdf" class="btn-pdf" data-pdf-link data-i18n="nav-pdf">
+          ↓ Download PDF (EN)
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top" class="container">
+    <!-- Hero / Profile -->
+    <div class="hero">
+      <div class="eyebrow" data-i18n="hero-eyebrow">Software Engineering Internship Portfolio · 2026–2027</div>
+      <div class="hero-grid">
+        <div>
+          <h1>Alfino Jauhar</h1>
+          <p class="hero-role">Full-Stack Web &amp; Systems Engineer · S1 Teknik Informatika (UNESA)</p>
+        </div>
+        <div class="hero-meta">
+          <div data-i18n="hero-loc">Surabaya &amp; Nganjuk Regency, East Java, ID</div>
+          <div><a href="mailto:alfina.jauhar@gmail.com">alfina.jauhar@gmail.com</a></div>
+          <div><a href="https://github.com/ASCENDINGHeat" target="_blank" rel="noreferrer">github.com/ASCENDINGHeat</a></div>
+          <div data-i18n="hero-avail">Available: Dec 2026 – Jul 2027</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="callout">
+      <div class="callout-title" data-i18n="profile-title">Engineering Profile</div>
+      <p data-i18n-html="profile-body">
+        Informatics Engineering undergraduate at <strong>Universitas Negeri Surabaya (UNESA)</strong> focused on
+        building reliable full-stack web applications, structured REST APIs, and hardware-connected companion
+        interfaces. Experienced across <strong>Laravel</strong>, <strong>SvelteKit</strong>, <strong>React</strong>,
+        <strong>PostgreSQL/SQLite</strong>, <strong>Docker</strong>, and real-time device protocols
+        (<strong>WebHID</strong>, <strong>MQTT</strong>, <strong>BLE GATT</strong>), complemented by a background in
+        graphic design and visual editing. Seeking a <strong>Full-Stack Software Engineering Internship</strong>
+        (Dec 2026 – Jul 2027) to ship production features and grow with strong engineering teams.
+      </p>
+    </div>
+
+    <!-- 01 Education -->
+    <section id="education">
+      <div class="section-head">
+        <h2><span class="section-num">01</span><span data-i18n="sec-01">Education</span></h2>
+        <div class="section-rule"></div>
+      </div>
+      <div class="edu-row">
+        <div class="edu-school" data-i18n="edu-school">Universitas Negeri Surabaya (UNESA) — S1 Teknik Informatika (B.Sc. in Informatics Engineering)</div>
+        <div class="edu-period" data-i18n="edu-period">Undergraduate</div>
+      </div>
+      <p class="edu-sub" data-i18n="edu-sub">Surabaya, East Java · Focus: Full-Stack Web Engineering, Databases &amp; Embedded Systems</p>
+      <p class="coursework" data-i18n-html="edu-coursework">
+        <strong>Relevant Coursework:</strong> Platform-Based Programming (PBP), Database Systems,
+        Object-Oriented Programming, Big Data &amp; Analytics, Digital Image Processing, Software Engineering.
+      </p>
+    </section>
+
+    <!-- 02 Technical Stack -->
+    <section id="stack">
+      <div class="section-head">
+        <h2><span class="section-num">02</span><span data-i18n="sec-02">Technical Stack</span></h2>
+        <div class="section-rule"></div>
+      </div>
+      <div class="stack-grid">
+        <div class="stack-label" data-i18n="stack-lang">Languages</div>
+        <div class="pill-row">
+          <span class="pill accent">JavaScript / TypeScript</span>
+          <span class="pill accent">PHP 8.4+</span>
+          <span class="pill">C / C++</span>
+          <span class="pill">Python</span>
+          <span class="pill">SQL</span>
+          <span class="pill">Kotlin / Dart</span>
+        </div>
+
+        <div class="stack-label" data-i18n="stack-fe">Frontend &amp; UI</div>
+        <div class="pill-row">
+          <span class="pill">SvelteKit 2 / Svelte 5</span>
+          <span class="pill">React 19</span>
+          <span class="pill">Tailwind CSS v4</span>
+          <span class="pill">Vite</span>
+          <span class="pill">WebHID API</span>
+          <span class="pill">Compose / Flutter</span>
+        </div>
+
+        <div class="stack-label" data-i18n="stack-be">Backend &amp; APIs</div>
+        <div class="pill-row">
+          <span class="pill">Laravel 12 / 13</span>
+          <span class="pill">Sanctum Auth</span>
+          <span class="pill">REST &amp; JSON APIs</span>
+          <span class="pill">Midtrans Snap</span>
+          <span class="pill">Django</span>
+          <span class="pill">MQTT / BLE GATT</span>
+        </div>
+
+        <div class="stack-label" data-i18n="stack-data">Data &amp; Storage</div>
+        <div class="pill-row">
+          <span class="pill">PostgreSQL</span>
+          <span class="pill">SQLite</span>
+          <span class="pill">Eloquent ORM</span>
+          <span class="pill">DuckDB</span>
+          <span class="pill">Spark / HDFS</span>
+          <span class="pill">PSRAM / NVS</span>
+        </div>
+
+        <div class="stack-label" data-i18n="stack-infra">Infra &amp; Design</div>
+        <div class="pill-row">
+          <span class="pill">Docker &amp; Compose</span>
+          <span class="pill">GitHub Actions CI/CD</span>
+          <span class="pill">GHCR</span>
+          <span class="pill">PHPUnit 12</span>
+          <span class="pill">ESP-IDF v6.1</span>
+          <span class="pill" data-i18n="pill-graphic">Graphic Editing</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 Featured Case Studies -->
+    <section id="case-studies">
+      <div class="section-head">
+        <h2><span class="section-num">03</span><span data-i18n="sec-03">Engineering Case Studies</span></h2>
+        <div class="section-rule"></div>
+      </div>
+
+      <div class="filter-bar" role="tablist" aria-label="Filter case studies">
+        <button class="filter-btn active" data-filter="all" data-i18n="filter-all">All Case Studies (3)</button>
+        <button class="filter-btn" data-filter="ascending-pc">01 · Ascending PC</button>
+        <button class="filter-btn" data-filter="ascendance">02 · Project ASCENDANCE</button>
+        <button class="filter-btn" data-filter="waste">03 · W.A.S.T.E.</button>
+      </div>
+
+      <!-- CASE STUDY 01: Ascending PC -->
+      <article class="case-study" data-project="ascending-pc" id="cs-ascending-pc">
+        <div class="case-head">
+          <div>
+            <div class="case-kicker" data-i18n-html="cs1-kicker">CASE STUDY 01 <span>Full-Stack Engineer · 2026</span></div>
+            <h3 class="case-title" data-i18n="cs1-title">Ascending PC — Multi-Vendor PC Marketplace</h3>
+          </div>
+          <div class="case-links">
+            <a href="https://github.com/ASCENDINGHeat/ascending-pc" target="_blank" rel="noreferrer">GitHub ↗</a>
+            <a href="https://github.com/ASCENDINGHeat/ascending-pc/blob/main/docs/ARCHITECTURE.md" target="_blank" rel="noreferrer" data-i18n="cs1-arch-link">Architecture Docs ↗</a>
+          </div>
+        </div>
+        <p class="case-tagline" data-i18n="cs1-tagline">
+          Full-stack multi-vendor PC hardware marketplace, 9-slot compatibility-checked PC Builder (Simulasi PC),
+          and Midtrans Snap payment platform.
+        </p>
+        <div class="pill-row">
+          <span class="pill accent">SvelteKit 2</span>
+          <span class="pill accent">Svelte 5</span>
+          <span class="pill">Laravel 12</span>
+          <span class="pill">Tailwind CSS v4</span>
+          <span class="pill">PostgreSQL</span>
+          <span class="pill">Sanctum</span>
+          <span class="pill">Midtrans Snap</span>
+          <span class="pill">Docker</span>
+        </div>
+
+        <div class="sub-label" data-i18n="lbl-problem">Problem &amp; System Goal</div>
+        <p style="margin:0;font-size:0.93rem;" data-i18n-html="cs1-problem">
+          Building a custom PC across independent sellers requires verifying component compatibility (CPU sockets and
+          RAM generations) while cleanly splitting a single buyer payment across multiple vendor shipments.
+          <strong>Ascending PC</strong> unifies a 9-slot interactive PC configurator (<em>Simulasi PC</em>),
+          self-service vendor portals, and automated multi-vendor order splitting backed by Midtrans Snap.
+        </p>
+
+        <div class="sub-label" data-i18n="lbl-arch">System Architecture</div>
+        <div class="arch-box">
+          <svg viewBox="0 0 760 205" width="760" height="205" role="img" aria-label="Ascending PC system architecture diagram">
+            <defs>
+              <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569" />
+              </marker>
+            </defs>
+            <!-- Row 1 -->
+            <rect x="16" y="42" width="142" height="50" rx="6" fill="#eff6ff" stroke="#1d4ed8" stroke-width="1.3" />
+            <text x="87" y="62" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">SvelteKit 2 UI</text>
+            <text x="87" y="78" text-anchor="middle" font-size="10" font-family="monospace" fill="#475569">Svelte 5 + Stores</text>
+
+            <rect x="206" y="42" width="142" height="50" rx="6" fill="#f8fafc" stroke="#0f172a" stroke-width="1.3" />
+            <text x="277" y="62" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">Laravel 12 API</text>
+            <text x="277" y="78" text-anchor="middle" font-size="10" font-family="monospace" fill="#475569">Sanctum + REST</text>
+
+            <rect x="396" y="42" width="150" height="50" rx="6" fill="#ecfdf5" stroke="#047857" stroke-width="1.3" />
+            <text x="471" y="62" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">PostgreSQL</text>
+            <text x="471" y="78" text-anchor="middle" font-size="10" font-family="monospace" fill="#475569">12 Migrations / ORM</text>
+
+            <rect x="594" y="42" width="148" height="50" rx="6" fill="#eff6ff" stroke="#1d4ed8" stroke-width="1.3" />
+            <text x="668" y="62" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">Midtrans Snap</text>
+            <text x="668" y="78" text-anchor="middle" font-size="10" font-family="monospace" fill="#475569">Payment Gateway</text>
+
+            <!-- Row 2 -->
+            <rect x="206" y="138" width="142" height="50" rx="6" fill="#ecfdf5" stroke="#047857" stroke-width="1.3" />
+            <text x="277" y="158" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">Public Storage</text>
+            <text x="277" y="174" text-anchor="middle" font-size="10" font-family="monospace" fill="#475569">Product Images</text>
+
+            <rect x="396" y="138" width="150" height="50" rx="6" fill="#f8fafc" stroke="#0f172a" stroke-width="1.3" />
+            <text x="471" y="158" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">Webhook Route</text>
+            <text x="471" y="174" text-anchor="middle" font-size="10" font-family="monospace" fill="#475569">SHA-512 Verify</text>
+
+            <!-- Edges -->
+            <line x1="158" y1="67" x2="204" y2="67" stroke="#475569" stroke-width="1.3" marker-end="url(#arrow)" />
+            <text x="181" y="59" text-anchor="middle" font-size="9.5" font-family="monospace" fill="#475569">REST</text>
+
+            <path d="M 87 92 L 87 163 L 204 163" fill="none" stroke="#475569" stroke-width="1.2" stroke-dasharray="4 3" marker-end="url(#arrow)" />
+            <text x="142" y="156" text-anchor="middle" font-size="9" font-family="monospace" fill="#475569">Multipart</text>
+
+            <line x1="348" y1="67" x2="394" y2="67" stroke="#475569" stroke-width="1.3" marker-end="url(#arrow)" />
+            <text x="371" y="59" text-anchor="middle" font-size="9" font-family="monospace" fill="#475569">Eloquent</text>
+
+            <path d="M 277 42 Q 471 2 668 40" fill="none" stroke="#475569" stroke-width="1.3" marker-end="url(#arrow)" />
+            <text x="471" y="18" text-anchor="middle" font-size="9.5" font-family="monospace" fill="#475569">Snap Token</text>
+
+            <path d="M 668 92 L 668 163 L 548 163" fill="none" stroke="#475569" stroke-width="1.3" marker-end="url(#arrow)" />
+            <text x="612" y="156" text-anchor="middle" font-size="9.5" font-family="monospace" fill="#475569">POST</text>
+
+            <line x1="471" y1="138" x2="471" y2="94" stroke="#475569" stroke-width="1.3" marker-end="url(#arrow)" />
+            <text x="478" y="119" text-anchor="start" font-size="9.5" font-family="monospace" fill="#475569">Sync</text>
+          </svg>
+          <p class="arch-caption" data-i18n="cs1-caption">Figure 1.1 — SvelteKit storefront, Laravel Sanctum API, relational order splitting, and Midtrans Snap webhook flow.</p>
+        </div>
+
+        <div class="metrics-grid">
+          <div class="metric-card">
+            <div class="metric-val">9-Slot</div>
+            <div class="metric-lbl" data-i18n="cs1-m1-lbl">PC Configurator</div>
+            <div class="metric-sub">AM4/AM5/LGA1700 + DDR4/5</div>
+          </div>
+          <div class="metric-card">
+            <div class="metric-val">12</div>
+            <div class="metric-lbl" data-i18n="cs1-m2-lbl">DB Migrations</div>
+            <div class="metric-sub">8 domain + Sanctum/core</div>
+          </div>
+          <div class="metric-card">
+            <div class="metric-val">SHA-512</div>
+            <div class="metric-lbl" data-i18n="cs1-m3-lbl">Webhook Auth</div>
+            <div class="metric-sub" data-i18n="cs1-m3-sub">Midtrans callback verify</div>
+          </div>
+          <div class="metric-card">
+            <div class="metric-val">4-Svc</div>
+            <div class="metric-lbl" data-i18n="cs1-m4-lbl">Docker Stack</div>
+            <div class="metric-sub">DB, API, Web, Gateway + CI</div>
+          </div>
+        </div>
+
+        <div class="notes-grid">
+          <div class="notes-col">
+            <h3 data-i18n="cs1-col1">API &amp; Multi-Vendor Checkout</h3>
+            <ul class="notes-list">
+              <li data-i18n-html="cs1-b1"><strong>Bearer Auth &amp; RBAC:</strong> Laravel Sanctum secures <code>/api/*</code> endpoints with self-service vendor onboarding (<code>/api/vendor/register</code>) and vendor-scoped product CRUD.</li>
+              <li data-i18n-html="cs1-b2"><strong>Order Splitting:</strong> Single buyer checkout creates one <code>ParentOrder</code> automatically partitioned by seller into <code>VendorOrder</code> groups (<code>pending → processing → shipped → delivered</code>).</li>
+              <li data-i18n-html="cs1-b3"><strong>Payment Webhooks:</strong> Generates Midtrans Snap tokens server-side and reconciles async callbacks via <code>POST /api/midtrans-callback</code> with SHA-512 verification.</li>
+            </ul>
+          </div>
+          <div class="notes-col">
+            <h3 data-i18n="cs1-col2">Database &amp; Frontend Design</h3>
+            <ul class="notes-list">
+              <li data-i18n-html="cs1-b4"><strong>Relational + JSON Schema:</strong> Modeled <code>users</code>, <code>vendors</code>, <code>products</code>, <code>cart</code>, <code>wishlists</code>, <code>parent_orders</code>, <code>vendor_orders</code>, <code>order_items</code>, and <code>payouts</code> with JSON <code>details</code> for hardware specs.</li>
+              <li data-i18n-html="cs1-b5"><strong>Svelte 5 State Stores:</strong> Reactive stores (<code>auth</code>, <code>user</code>, <code>cart</code>, <code>wishlist</code>) power selective <code>CartDrawer</code> checkout, stock checks, and bulk add-to-cart from <em>Simulasi PC</em>.</li>
+              <li data-i18n-html="cs1-b6"><strong>Containerized CI/CD:</strong> Multi-service Docker Compose (<code>db</code>, <code>backend</code>, <code>frontend</code>, <code>gateway</code>) with GitHub Actions publishing to GHCR.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="callout" style="margin-top: 18px;">
+          <div class="callout-title" data-i18n="lbl-challenge">Key Technical Challenge &amp; Engineering Trade-off</div>
+          <p data-i18n-html="cs1-challenge">
+            <strong>Decoupling Payment Settlement from Multi-Seller Fulfillment:</strong> Separating <code>ParentOrder</code>
+            (buyer payment lifecycle) from <code>VendorOrder</code> + <code>OrderItem</code> (per-seller fulfillment &amp;
+            payouts) kept Midtrans webhook updates atomic while letting each seller fulfill independently.
+            <strong>Trade-off:</strong> Stored CPU socket and RAM generation attributes in a structured JSON <code>details</code>
+            column rather than 10 category-specific EAV tables — simplifying migrations and CRUD while still powering strict
+            PC Builder compatibility filters.
+          </p>
+        </div>
+      </article>
+
+      <!-- CASE STUDY 02: Project ASCENDANCE -->
+      <article class="case-study" data-project="ascendance" id="cs-ascendance">
+        <div class="case-head">
+          <div>
+            <div class="case-kicker" data-i18n-html="cs2-kicker">CASE STUDY 02 <span>Sole Systems &amp; Full-Stack Engineer · 2026</span></div>
+            <h3 class="case-title" data-i18n="cs2-title">Project ASCENDANCE — WebHID Tuner &amp; USB DAC</h3>
+          </div>
+          <div class="case-links">
+            <a href="https://github.com/ASCENDINGHeat/ascendance-esp32-dac" target="_blank" rel="noreferrer">GitHub ↗</a>
+            <a href="https://github.com/ASCENDINGHeat/ascendance-esp32-dac/blob/main/docs/reference/architecture.md" target="_blank" rel="noreferrer" data-i18n="cs2-arch-link">Architecture ↗</a>
+          </div>
+        </div>
+        <p class="case-tagline" data-i18n="cs2-tagline">
+          Cross-platform audio ecosystem pairing a React WebHID live tuner and Kotlin Jetpack Compose Android app
+          with dual-core ESP32-S3 USB DAC/DSP firmware.
+        </p>
+        <div class="pill-row">
+          <span class="pill accent">React</span>
+          <span class="pill accent">Vite</span>
+          <span class="pill">WebHID API</span>
+          <span class="pill">Kotlin</span>
+          <span class="pill">Jetpack Compose</span>
+          <span class="pill">C / ESP-IDF v6.1</span>
+          <span class="pill">esp-dsp SIMD</span>
+          <span class="pill">GitHub Actions</span>
+        </div>
+
+        <div class="sub-label" data-i18n="lbl-problem">Problem &amp; System Goal</div>
+        <p style="margin:0;font-size:0.93rem;" data-i18n-html="cs2-problem">
+          Hardware audio DSPs often lock EQ tuning behind OS-specific desktop drivers or tedious rotary menus.
+          <strong>ASCENDANCE</strong> turns an ESP32-S3 and TI PCM5102A DAC into a driverless 24-bit/48 kHz USB DAC
+          with live, click-free parametric DSP tuning over a single USB-C cable from both a zero-install
+          <strong>React WebHID</strong> browser app and a native <strong>Kotlin Compose</strong> Android companion.
+        </p>
+
+        <div class="sub-label" data-i18n="lbl-arch">System Architecture</div>
+        <div class="arch-box">
+          <svg viewBox="0 0 760 195" width="760" height="195" role="img" aria-label="Project ASCENDANCE system architecture diagram">
+            <!-- Left Clients -->
+            <rect x="16" y="20" width="142" height="48" rx="6" fill="#eff6ff" stroke="#1d4ed8" stroke-width="1.3" />
+            <text x="87" y="40" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">WebHID Tuner</text>
+            <text x="87" y="56" text-anchor="middle" font-size="10" font-family="monospace" fill="#475569">React + Vite App</text>
+
+            <rect x="16" y="124" width="142" height="48" rx="6" fill="#eff6ff" stroke="#1d4ed8" stroke-width="1.3" />
+            <text x="87" y="144" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">Android App</text>
+            <text x="87" y="160" text-anchor="middle" font-size="10" font-family="monospace" fill="#475569">Kotlin + Compose</text>
+
+            <!-- USB-C Composite -->
+            <rect x="210" y="72" width="142" height="48" rx="6" fill="#fef3c7" stroke="#d97706" stroke-width="1.3" />
+            <text x="281" y="92" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">USB-C Stack</text>
+            <text x="281" y="108" text-anchor="middle" font-size="10" font-family="monospace" fill="#475569">UAC1 + HID Ctrl</text>
+
+            <!-- ESP32 Cores -->
+            <rect x="406" y="20" width="142" height="48" rx="6" fill="#f8fafc" stroke="#0f172a" stroke-width="1.3" />
+            <text x="477" y="40" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">ESP32 Core 0</text>
+            <text x="477" y="56" text-anchor="middle" font-size="10" font-family="monospace" fill="#475569">OLED, FFT, HID</text>
+
+            <rect x="406" y="124" width="142" height="48" rx="6" fill="#f8fafc" stroke="#0f172a" stroke-width="1.3" />
+            <text x="477" y="144" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">ESP32 Core 1</text>
+            <text x="477" y="160" text-anchor="middle" font-size="10" font-family="monospace" fill="#475569">10-Band DSP + I2S</text>
+
+            <!-- Storage & DAC -->
+            <rect x="602" y="20" width="142" height="48" rx="6" fill="#ecfdf5" stroke="#047857" stroke-width="1.3" />
+            <text x="673" y="40" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">Flash NVS</text>
+            <text x="673" y="56" text-anchor="middle" font-size="10" font-family="monospace" fill="#475569">8 User Presets</text>
+
+            <rect x="602" y="124" width="142" height="48" rx="6" fill="#ecfdf5" stroke="#047857" stroke-width="1.3" />
+            <text x="673" y="144" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">PCM5102A DAC</text>
+            <text x="673" y="160" text-anchor="middle" font-size="10" font-family="monospace" fill="#475569">TDA1308 Amp</text>
+
+            <!-- Edges -->
+            <line x1="160" y1="48" x2="208" y2="86" stroke="#475569" stroke-width="1.3" marker-start="url(#arrow)" marker-end="url(#arrow)" />
+            <text x="184" y="56" text-anchor="middle" font-size="9" font-family="monospace" fill="#475569">WebHID</text>
+
+            <line x1="160" y1="144" x2="208" y2="106" stroke="#475569" stroke-width="1.3" marker-start="url(#arrow)" marker-end="url(#arrow)" />
+            <text x="184" y="142" text-anchor="middle" font-size="9" font-family="monospace" fill="#475569">USB-C</text>
+
+            <line x1="352" y1="86" x2="404" y2="48" stroke="#475569" stroke-width="1.3" marker-end="url(#arrow)" />
+            <text x="372" y="58" text-anchor="middle" font-size="9" font-family="monospace" fill="#475569">HID</text>
+
+            <line x1="352" y1="106" x2="404" y2="144" stroke="#475569" stroke-width="1.3" marker-end="url(#arrow)" />
+            <text x="372" y="140" text-anchor="middle" font-size="9" font-family="monospace" fill="#475569">PCM</text>
+
+            <line x1="548" y1="44" x2="600" y2="44" stroke="#475569" stroke-width="1.3" marker-end="url(#arrow)" />
+            <text x="574" y="36" text-anchor="middle" font-size="9" font-family="monospace" fill="#475569">Save</text>
+
+            <line x1="477" y1="68" x2="477" y2="122" stroke="#475569" stroke-width="1.3" marker-end="url(#arrow)" />
+            <text x="484" y="99" text-anchor="start" font-size="9" font-family="monospace" fill="#475569">Xfade</text>
+
+            <line x1="548" y1="148" x2="600" y2="148" stroke="#475569" stroke-width="1.3" marker-end="url(#arrow)" />
+            <text x="574" y="140" text-anchor="middle" font-size="9" font-family="monospace" fill="#475569">I2S</text>
+          </svg>
+          <p class="arch-caption" data-i18n="cs2-caption">Figure 2.1 — Cross-platform WebHID &amp; Android USB-C control planes coupled to dual-core ESP32-S3 DSP firmware.</p>
+        </div>
+
+        <div class="metrics-grid">
+          <div class="metric-card">
+            <div class="metric-val">24-bit</div>
+            <div class="metric-lbl">USB Audio UAC1</div>
+            <div class="metric-sub" data-i18n="cs2-m1-sub">44.1 &amp; 48.0 kHz stereo</div>
+          </div>
+          <div class="metric-card">
+            <div class="metric-val">10-Band</div>
+            <div class="metric-lbl" data-i18n="cs2-m2-lbl">Dual-Mono EQ</div>
+            <div class="metric-sub" data-i18n="cs2-m2-sub">float64 sub-bass + SIMD</div>
+          </div>
+          <div class="metric-card">
+            <div class="metric-val">15 ms</div>
+            <div class="metric-lbl" data-i18n="cs2-m3-lbl">Click-Free Xfade</div>
+            <div class="metric-sub" data-i18n="cs2-m3-sub">Live slider preview</div>
+          </div>
+          <div class="metric-card">
+            <div class="metric-val" data-i18n="cs2-m4-val">8 Slots</div>
+            <div class="metric-lbl" data-i18n="cs2-m4-lbl">Hardware Presets</div>
+            <div class="metric-sub" data-i18n="cs2-m4-sub">Zero flash wear tuning</div>
+          </div>
+        </div>
+
+        <div class="notes-grid">
+          <div class="notes-col">
+            <h3 data-i18n="cs2-col1">WebHID &amp; Android Clients</h3>
+            <ul class="notes-list">
+              <li data-i18n-html="cs2-b1"><strong>Single-File WebHID Tuner:</strong> Modular React + Vite app bundles into one offline-ready HTML file with live EQ curves, AutoEQ/APO <code>.txt</code>/<code>.json</code> import, and FIR <code>.wav</code> upload.</li>
+              <li data-i18n-html="cs2-b2"><strong>Android USB Companion:</strong> Native Kotlin + Jetpack Compose app (<code>com.ascendance.dac</code>) provides touch/pinch EQ graphing and A/B bypass without interrupting system audio.</li>
+              <li data-i18n-html="cs2-b3"><strong>Binary Protocol Parity:</strong> Shared HID test vectors (<code>docs/protocol/hid_vectors.json</code>) enforce byte-exact compatibility across firmware, WebHID, and Android.</li>
+            </ul>
+          </div>
+          <div class="notes-col">
+            <h3 data-i18n="cs2-col2">Dual-Core Firmware &amp; DSP</h3>
+            <ul class="notes-list">
+              <li data-i18n-html="cs2-b4"><strong>Core Isolation:</strong> Pinned USB HID, 1024-pt FFT spectrum (10 FPS), SSD1306 OLED UI, and NVS persistence to Core 0; dedicated Core 1 to real-time audio DSP and I2S DMA.</li>
+              <li data-i18n-html="cs2-b5"><strong>Precision DSP Chain:</strong> Combines <code>float64</code> sub-bass biquads (&lt;120 Hz), <code>esp-dsp</code> PIE SIMD filters, 256-tap FIR, BS2B crossfeed, true-peak limiter (<code>-0.5 dBFS</code>), and 24-bit TPDF dither.</li>
+              <li data-i18n-html="cs2-b6"><strong>Automated Releases:</strong> GitHub Actions builds ESP-IDF firmware, single-file WebHID bundle, and Android APK on every release.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="callout" style="margin-top: 18px;">
+          <div class="callout-title" data-i18n="lbl-challenge">Key Technical Challenge &amp; Engineering Trade-off</div>
+          <p data-i18n-html="cs2-challenge">
+            <strong>Zero-Glitch Live Tuning Without Flash Wear:</strong> Dragging EQ sliders in WebHID or Android streams
+            rapid parameter updates while audio is playing. I decoupled volatile RAM <em>Preview Live</em> state (using
+            15 ms coefficient crossfading) from explicit <em>Save to DAC</em> NVS commits. <strong>Trade-off:</strong>
+            Targeted Asynchronous USB Audio Class 1.0 (24-bit/48 kHz, 294-byte isochronous packets + 10.14 PI+EMA feedback)
+            to fit ESP32-S3's 1,024-byte DWC2 FIFO and guarantee driverless plug-and-play across OSes rather than UAC2.
+          </p>
+        </div>
+      </article>
+
+      <!-- CASE STUDY 03: W.A.S.T.E. -->
+      <article class="case-study" data-project="waste" id="cs-waste">
+        <div class="case-head">
+          <div>
+            <div class="case-kicker" data-i18n-html="cs3-kicker">CASE STUDY 03 <span>Sole Firmware &amp; Mobile Engineer · 2026</span></div>
+            <h3 class="case-title" data-i18n="cs3-title">W.A.S.T.E. — Dual-Transport IoT &amp; Flutter App</h3>
+          </div>
+          <div class="case-links">
+            <a href="https://github.com/ASCENDINGHeat/waste-trash-bin" target="_blank" rel="noreferrer">GitHub ↗</a>
+            <a href="https://github.com/ASCENDINGHeat/waste-trash-bin/releases/tag/v1.1.0" target="_blank" rel="noreferrer" data-i18n="cs3-rel-link">Release v1.1.0 ↗</a>
+          </div>
+        </div>
+        <p class="case-tagline" data-i18n="cs3-tagline">
+          Dual-core ESP32-S3 smart receptacle firmware with self-healing MQTT/BLE telemetry, Octal PSRAM offline
+          buffering, and a cross-platform Flutter companion app.
+        </p>
+        <div class="pill-row">
+          <span class="pill accent">Flutter 3</span>
+          <span class="pill accent">Dart</span>
+          <span class="pill">MQTT (Flespi)</span>
+          <span class="pill">BLE GATT (NimBLE)</span>
+          <span class="pill">C / ESP-IDF v6.1</span>
+          <span class="pill">Octal PSRAM</span>
+          <span class="pill">GitHub Actions</span>
+        </div>
+
+        <div class="sub-label" data-i18n="lbl-problem">Problem &amp; System Goal</div>
+        <p style="margin:0;font-size:0.93rem;" data-i18n-html="cs3-problem">
+          Consumer smart bins commonly fail due to Wi-Fi dropouts losing telemetry, ultrasonic echo spikes misreporting
+          fill depth, and idle servo stall current draining power. <strong>W.A.S.T.E.</strong> pairs fault-tolerant
+          dual-core ESP32-S3 firmware with a <strong>Flutter 3</strong> companion app that automatically fails over
+          between cloud <strong>MQTT</strong> and local <strong>BLE GATT</strong>.
+        </p>
+
+        <div class="sub-label" data-i18n="lbl-arch">System Architecture</div>
+        <div class="arch-box">
+          <svg viewBox="0 0 760 200" width="760" height="200" role="img" aria-label="W.A.S.T.E. system architecture diagram">
+            <!-- Row 1 -->
+            <rect x="16" y="24" width="142" height="50" rx="6" fill="#eff6ff" stroke="#1d4ed8" stroke-width="1.3" />
+            <text x="87" y="44" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">Sensors &amp; Servo</text>
+            <text x="87" y="60" text-anchor="middle" font-size="10" font-family="monospace" fill="#475569">PIR, HC-SR04, SG90</text>
+
+            <rect x="206" y="24" width="144" height="50" rx="6" fill="#f8fafc" stroke="#0f172a" stroke-width="1.3" />
+            <text x="278" y="44" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">Core 0 FSM</text>
+            <text x="278" y="60" text-anchor="middle" font-size="10" font-family="monospace" fill="#475569">5-Ping Median Filter</text>
+
+            <rect x="398" y="24" width="146" height="50" rx="6" fill="#fef3c7" stroke="#d97706" stroke-width="1.3" />
+            <text x="471" y="44" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">Net Manager</text>
+            <text x="471" y="60" text-anchor="middle" font-size="10" font-family="monospace" fill="#475569">MQTT + NimBLE</text>
+
+            <rect x="594" y="24" width="148" height="50" rx="6" fill="#eff6ff" stroke="#1d4ed8" stroke-width="1.3" />
+            <text x="668" y="44" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">Flutter App</text>
+            <text x="668" y="60" text-anchor="middle" font-size="10" font-family="monospace" fill="#475569">Dashboard &amp; Control</text>
+
+            <!-- Row 2 -->
+            <rect x="206" y="128" width="144" height="50" rx="6" fill="#f8fafc" stroke="#0f172a" stroke-width="1.3" />
+            <text x="278" y="148" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">Core 1 OLED</text>
+            <text x="278" y="164" text-anchor="middle" font-size="10" font-family="monospace" fill="#475569">400kHz I2C, 85-Frame</text>
+
+            <rect x="398" y="128" width="146" height="50" rx="6" fill="#ecfdf5" stroke="#047857" stroke-width="1.3" />
+            <text x="471" y="148" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">8MB PSRAM</text>
+            <text x="471" y="164" text-anchor="middle" font-size="10" font-family="monospace" fill="#475569">256-Slot Ring Buffer</text>
+
+            <!-- Edges -->
+            <line x1="158" y1="49" x2="204" y2="49" stroke="#475569" stroke-width="1.3" marker-end="url(#arrow)" />
+            <text x="181" y="41" text-anchor="middle" font-size="9" font-family="monospace" fill="#475569">ISR/PWM</text>
+
+            <line x1="350" y1="49" x2="396" y2="49" stroke="#475569" stroke-width="1.3" marker-end="url(#arrow)" />
+            <text x="373" y="41" text-anchor="middle" font-size="9" font-family="monospace" fill="#475569">JSON</text>
+
+            <line x1="546" y1="49" x2="592" y2="49" stroke="#475569" stroke-width="1.3" marker-start="url(#arrow)" marker-end="url(#arrow)" />
+            <text x="569" y="41" text-anchor="middle" font-size="9" font-family="monospace" fill="#475569">MQTT/BLE</text>
+
+            <line x1="278" y1="74" x2="278" y2="126" stroke="#475569" stroke-width="1.2" stroke-dasharray="4 3" marker-end="url(#arrow)" />
+            <text x="285" y="104" text-anchor="start" font-size="9" font-family="monospace" fill="#475569">HUD State</text>
+
+            <line x1="471" y1="76" x2="471" y2="126" stroke="#475569" stroke-width="1.3" marker-start="url(#arrow)" marker-end="url(#arrow)" />
+            <text x="478" y="104" text-anchor="start" font-size="9" font-family="monospace" fill="#475569">Offline Queue</text>
+          </svg>
+          <p class="arch-caption" data-i18n="cs3-caption">Figure 3.1 — Dual-core sensor FSM, 256-slot PSRAM offline ring buffer, and dual-transport MQTT/BLE Flutter sync.</p>
+        </div>
+
+        <div class="metrics-grid">
+          <div class="metric-card">
+            <div class="metric-val">256-Slot</div>
+            <div class="metric-lbl" data-i18n="cs3-m1-lbl">PSRAM Buffer</div>
+            <div class="metric-sub" data-i18n="cs3-m1-sub">0 lost events offline</div>
+          </div>
+          <div class="metric-card">
+            <div class="metric-val">150 ms</div>
+            <div class="metric-lbl" data-i18n="cs3-m2-lbl">Motion Trigger</div>
+            <div class="metric-sub" data-i18n="cs3-m2-sub">500 ms soft-close ramp</div>
+          </div>
+          <div class="metric-card">
+            <div class="metric-val">5-Ping</div>
+            <div class="metric-lbl" data-i18n="cs3-m3-lbl">Median Filter</div>
+            <div class="metric-sub" data-i18n="cs3-m3-sub">Rejects echo spikes</div>
+          </div>
+          <div class="metric-card">
+            <div class="metric-val">0 mA</div>
+            <div class="metric-lbl" data-i18n="cs3-m4-lbl">Idle Servo Draw</div>
+            <div class="metric-sub">PWM auto-detach @ 400ms</div>
+          </div>
+        </div>
+
+        <div class="notes-grid">
+          <div class="notes-col">
+            <h3 data-i18n="cs3-col1">Telemetry &amp; Flutter Companion</h3>
+            <ul class="notes-list">
+              <li data-i18n-html="cs3-b1"><strong>Dual-Transport Failover:</strong> Flutter dashboard (<code>waste_connection_service.dart</code>) streams JSON telemetry over <strong>MQTT</strong> (Flespi/EMQX/Mosquitto + LWT) and auto-switches to <strong>BLE GATT</strong> (<code>0xFF00–0xFF06</code>) offline.</li>
+              <li data-i18n-html="cs3-b2"><strong>Zero-Touch Provisioning:</strong> BLE provisioning sheet configures Wi-Fi and MQTT credentials directly from mobile without reflashing.</li>
+              <li data-i18n-html="cs3-b3"><strong>Remote Control &amp; Analytics:</strong> Supports remote <code>open_lid</code>, instant <code>measure_now</code>, runtime depth calibration (<code>10–30 cm</code>), and local fill-level history charts.</li>
+            </ul>
+          </div>
+          <div class="notes-col">
+            <h3 data-i18n="cs3-col2">Firmware Reliability &amp; Storage</h3>
+            <ul class="notes-list">
+              <li data-i18n-html="cs3-b4"><strong>Offline Durability:</strong> Buffers up to 256 telemetry events in 8 MB Octal PSRAM during Wi-Fi outages and persists lifetime <code>open_cycles</code> in Flash NVS, flushing chronologically on reconnect.</li>
+              <li data-i18n-html="cs3-b5"><strong>Kinematics &amp; Power Hygiene:</strong> 5-ping median filtering rejects liner echoes; <code>1.5 s</code> PIR blanking and <code>400 ms</code> PWM auto-detach stop ghost triggers and stall current.</li>
+              <li data-i18n-html="cs3-b6"><strong>Decoupled Core 1 OLED:</strong> Dedicated Core 1 task streams an 85-frame Atkinson-dithered animation from PSRAM at 15–25 FPS with zero network jitter.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="callout" style="margin-top: 18px;">
+          <div class="callout-title" data-i18n="lbl-challenge">Key Technical Challenge &amp; Engineering Trade-off</div>
+          <p data-i18n-html="cs3-challenge">
+            <strong>Preventing Telemetry Loss &amp; Servo-Induced Ghost Loops:</strong> Servo transients on the 5V rail
+            initially caused false PIR re-triggers, while Wi-Fi dropouts discarded fill telemetry. I implemented a
+            <code>1.5 s</code> PIR blanking window + <code>400 ms</code> LEDC PWM auto-detach alongside a 256-slot PSRAM
+            ring buffer that flushes chronologically once MQTT reconnects. <strong>Trade-off:</strong> Stored transient
+            offline telemetry in Octal PSRAM (persisting only cumulative counters in Flash NVS) to eliminate flash
+            write-cycle wear while surviving multi-hour Wi-Fi outages.
+          </p>
+        </div>
+      </article>
+    </section>
+
+    <!-- 04 & 05 Additional Projects & Experience -->
+    <section id="extras">
+      <div class="section-head">
+        <h2><span class="section-num">04</span><span data-i18n="sec-04">Additional Engineering Projects</span></h2>
+        <div class="section-rule"></div>
+      </div>
+
+      <div class="mini-grid">
+        <div class="mini-card">
+          <div class="mini-head">
+            <div>
+              <span class="mini-title" data-i18n="mini1-title">PC-NI-BOS — Full-Stack Multi-Vendor E-Commerce</span>
+              <span class="mini-stack">Laravel 12/13 · React 19 · Tailwind v4 · PHPUnit 12</span>
+            </div>
+            <a href="https://github.com/ASCENDINGHeat/pc-ni-bos" target="_blank" rel="noreferrer">GitHub ↗</a>
+          </div>
+          <p data-i18n="mini1-desc">
+            Multi-vendor e-commerce platform featuring Laravel Sanctum token auth, atomic cart checkout with pessimistic
+            inventory locks, zero-config SQLite + cloud PostgreSQL discovery, multi-stage Docker + Render Blueprint, and
+            80 passing PHPUnit tests (424 assertions).
+          </p>
+        </div>
+
+        <div class="mini-card">
+          <div class="mini-head">
+            <div>
+              <span class="mini-title" data-i18n="mini2-title">IMDb Content-Based Movie Recommendation Pipeline</span>
+              <span class="mini-stack">Python · DuckDB · Hadoop HDFS · Spark MLlib</span>
+            </div>
+            <a href="https://github.com/ASCENDINGHeat/big-data-uas-recom-system" target="_blank" rel="noreferrer">GitHub ↗</a>
+          </div>
+          <p data-i18n-html="mini2-desc">
+            End-to-end Big Data recommendation pipeline pairing memory-bounded out-of-core DuckDB ETL with Apache Hadoop
+            HDFS storage and Spark MLlib <code>BucketedRandomProjectionLSH</code> over weighted, L2-normalized multi-modal
+            feature vectors.
+          </p>
+        </div>
+
+        <div class="mini-card">
+          <div class="mini-head">
+            <div>
+              <span class="mini-title" data-i18n="mini3-title">Structural Health &amp; Crack Diagnostics Hub</span>
+              <span class="mini-stack">Python · Django · OpenCV · YOLOv8 Nano</span>
+            </div>
+            <a href="https://github.com/ASCENDINGHeat/UAS-PCD" target="_blank" rel="noreferrer">GitHub ↗</a>
+          </div>
+          <p data-i18n="mini3-desc">
+            Real-time concrete crack inspection SPA utilizing a 30 FPS multi-threaded video grabber, 5 FPS CPU-regulated
+            YOLOv8 inference, CLAHE luminance enhancement in YCrCb space, and an interactive still-image analysis studio.
+          </p>
+        </div>
+      </div>
+
+      <div class="section-head" style="margin-top: 32px;">
+        <h2><span class="section-num">05</span><span data-i18n="sec-05">Experience &amp; Background</span></h2>
+        <div class="section-rule"></div>
+      </div>
+
+      <div class="exp-item">
+        <div class="exp-head">
+          <div class="exp-role" data-i18n-html="exp1-role">Graphic Designer &amp; Visual Editor (Graphic-Only) <span>— Freelance / Independent</span></div>
+          <div class="exp-period" data-i18n="exp1-period">Experience</div>
+        </div>
+        <ul class="notes-list">
+          <li data-i18n="exp1-b1">Designed digital graphic assets, editorial layouts, and image edits with strong attention to typography, visual hierarchy, color contrast, and grid composition.</li>
+          <li data-i18n="exp1-b2">Translated visual design discipline directly into frontend engineering — building clean, structured, and responsive web and mobile interfaces in SvelteKit, React, Tailwind CSS, and Jetpack Compose.</li>
+        </ul>
+      </div>
+
+      <div class="exp-item">
+        <div class="exp-head">
+          <div class="exp-role" data-i18n-html="exp2-role">Informatics Engineering Undergraduate (S1 Teknik Informatika) <span>— Universitas Negeri Surabaya (UNESA)</span></div>
+          <div class="exp-period" data-i18n="exp2-period">Present</div>
+        </div>
+        <ul class="notes-list">
+          <li data-i18n="exp2-b1">Engineered end-to-end software across full-stack web marketplaces, big data pipelines, computer vision diagnostics, and dual-core embedded IoT ecosystems.</li>
+          <li data-i18n="exp2-b2">Maintained production-oriented engineering practices including automated GitHub Actions CI/CD, multi-stage Docker builds, PHPUnit test suites, and structured architectural documentation.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 06 Contact -->
+    <section id="contact">
+      <div class="section-head">
+        <h2><span class="section-num">06</span><span data-i18n="sec-06">Internship Availability &amp; Contact</span></h2>
+        <div class="section-rule"></div>
+      </div>
+
+      <div class="contact-box">
+        <div>
+          <h3 data-i18n="contact-title">Let's Build Together</h3>
+          <p data-i18n-html="contact-body">
+            Available for <strong>Full-Stack / Backend / Frontend Software Engineering Internships</strong> from
+            <strong>December 2026 to July 2027</strong>. Based in <strong>Surabaya &amp; Nganjuk Regency, East Java</strong>
+            — open to on-site, hybrid, or remote roles.
+          </p>
+          <div class="contact-actions">
+            <a href="./assets/portfolio.pdf" download="Alfino-Jauhar-SWE-Portfolio-EN.pdf" class="btn-pdf" data-pdf-link data-i18n="contact-pdf">↓ Download 5-Page PDF (EN)</a>
+            <button id="copy-email-btn" class="btn-outline" data-email="alfina.jauhar@gmail.com">Copy Email</button>
+          </div>
+        </div>
+        <div class="contact-links">
+          <div><strong>Email:</strong> <a href="mailto:alfina.jauhar@gmail.com">alfina.jauhar@gmail.com</a></div>
+          <div><strong>GitHub:</strong> <a href="https://github.com/ASCENDINGHeat" target="_blank" rel="noreferrer">github.com/ASCENDINGHeat</a></div>
+          <div data-i18n-html="contact-loc"><strong>Location:</strong> Surabaya &amp; Nganjuk Regency, ID</div>
+          <div data-i18n-html="contact-win"><strong>Window:</strong> Dec 2026 – Jul 2027</div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <span data-i18n="footer-left">Alfino Jauhar · Full-Stack Software Engineering Portfolio</span>
+      <span data-i18n="footer-right">Clean Technical Editorial · Synced with Typst PDF</span>
+    </footer>
+  </main>
+
+  <script src="./i18n.js"></script>
+  <script src="./script.js"></script>
+</body>
+</html>
