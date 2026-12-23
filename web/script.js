@@ -1,4 +1,4 @@
-// Lightweight interactivity: EN/ID language switcher, case-study filter, scroll spy & copy-email feedback
+// Lightweight interactivity: Light/Dark theme toggle, EN/ID switcher, case-study filter, scroll spy & copy-email
 
 document.addEventListener("DOMContentLoaded", () => {
   let currentLang = "en";
@@ -6,7 +6,50 @@ document.addEventListener("DOMContentLoaded", () => {
   const copyBtn = document.getElementById("copy-email-btn");
   const langButtons = document.querySelectorAll(".lang-btn");
   const pdfLinks = document.querySelectorAll("[data-pdf-link]");
+  const themeBtn = document.getElementById("theme-toggle-btn");
 
+  // 0. Theme Toggle (Clean Editorial Light + Technical Slate Dark)
+  function applyTheme(theme) {
+    const resolved = theme === "dark" ? "dark" : "light";
+    document.documentElement.dataset.theme = resolved;
+    if (themeBtn) {
+      themeBtn.setAttribute("aria-pressed", String(resolved === "dark"));
+      themeBtn.setAttribute(
+        "aria-label",
+        resolved === "dark" ? "Switch to Light theme" : "Switch to Dark theme"
+      );
+    }
+    try {
+      localStorage.setItem("portfolio-theme", resolved);
+    } catch {
+      // Ignore storage restrictions in sandboxed webviews
+    }
+    if (window.EQ_TUNER && typeof window.EQ_TUNER.redraw === "function") {
+      window.EQ_TUNER.redraw();
+    }
+  }
+
+  try {
+    const savedTheme = localStorage.getItem("portfolio-theme");
+    if (savedTheme === "dark" || savedTheme === "light") {
+      applyTheme(savedTheme);
+    } else if (window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches) {
+      applyTheme("dark");
+    } else {
+      applyTheme("light");
+    }
+  } catch {
+    applyTheme("light");
+  }
+
+  if (themeBtn) {
+    themeBtn.addEventListener("click", () => {
+      const next = document.documentElement.dataset.theme === "dark" ? "light" : "dark";
+      applyTheme(next);
+    });
+  }
+
+  // 1. Bilingual Language Switcher
   function applyLanguage(lang) {
     if (!dict[lang]) return;
     currentLang = lang;
@@ -44,6 +87,16 @@ document.addEventListener("DOMContentLoaded", () => {
       btn.setAttribute("aria-pressed", String(active));
     });
 
+    if (window.ARCH_SIM && typeof window.ARCH_SIM.setLang === "function") {
+      window.ARCH_SIM.setLang(lang);
+    }
+    if (window.EQ_TUNER && typeof window.EQ_TUNER.setLang === "function") {
+      window.EQ_TUNER.setLang(lang);
+    }
+    if (window.CMD_PALETTE && typeof window.CMD_PALETTE.setLang === "function") {
+      window.CMD_PALETTE.setLang(lang);
+    }
+
     try {
       localStorage.setItem("portfolio-lang", lang);
     } catch {
@@ -65,7 +118,7 @@ document.addEventListener("DOMContentLoaded", () => {
     // Default EN already rendered in HTML
   }
 
-  // 1. Case Study Filter Tabs
+  // 2. Case Study Filter Tabs
   const filterButtons = document.querySelectorAll(".filter-btn");
   const caseStudies = document.querySelectorAll(".case-study");
 
@@ -82,10 +135,14 @@ document.addEventListener("DOMContentLoaded", () => {
           card.classList.add("hidden");
         }
       });
+
+      if (window.EQ_TUNER && typeof window.EQ_TUNER.redraw === "function") {
+        requestAnimationFrame(() => window.EQ_TUNER.redraw());
+      }
     });
   });
 
-  // 2. Copy Email Button (in-page feedback, no alert())
+  // 3. Copy Email Button (in-page feedback, no alert())
   if (copyBtn) {
     copyBtn.addEventListener("click", async () => {
       const email = copyBtn.dataset.email;
@@ -102,7 +159,7 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   }
 
-  // 3. Active Topbar Link on Scroll
+  // 4. Active Topbar Link on Scroll
   const sections = document.querySelectorAll("section[id]");
   const navLinks = document.querySelectorAll(".nav-links a[href^='#']");
 
@@ -121,4 +178,14 @@ document.addEventListener("DOMContentLoaded", () => {
   );
 
   sections.forEach((sec) => observer.observe(sec));
+
+  window.PORTFOLIO_UI = {
+    toggleTheme() {
+      const next = document.documentElement.dataset.theme === "dark" ? "light" : "dark";
+      applyTheme(next);
+    },
+    setLang(lang) {
+      applyLanguage(lang);
+    },
+  };
 });

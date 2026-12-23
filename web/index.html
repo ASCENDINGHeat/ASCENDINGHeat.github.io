@@ -18,13 +18,27 @@
         <a href="#case-studies" data-i18n="nav-cases">Case Studies</a>
         <a href="#extras" data-i18n="nav-extras">Experience</a>
         <a href="#contact" data-i18n="nav-contact">Contact</a>
-        <div class="lang-toggle" role="group" aria-label="Language">
-          <button type="button" class="lang-btn active" data-lang="en" aria-pressed="true">EN</button>
-          <button type="button" class="lang-btn" data-lang="id" aria-pressed="false">ID</button>
+        <div class="topbar-tools">
+          <button type="button" class="tool-btn" data-cmdk-open aria-label="Open command palette (Cmd+K)">
+            <span>⌘K</span>
+          </button>
+          <div class="lang-toggle" role="group" aria-label="Language">
+            <button type="button" class="lang-btn active" data-lang="en" aria-pressed="true">EN</button>
+            <button type="button" class="lang-btn" data-lang="id" aria-pressed="false">ID</button>
+          </div>
+          <button type="button" id="theme-toggle-btn" class="tool-btn" aria-label="Switch to Dark theme" aria-pressed="false">
+            <svg class="theme-icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+            </svg>
+            <svg class="theme-icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="4"/>
+              <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+            </svg>
+          </button>
+          <a href="./assets/portfolio.pdf" download="Alfino-Jauhar-SWE-Portfolio-EN.pdf" class="btn-pdf" data-pdf-link data-i18n="nav-pdf">
+            ↓ Download PDF (EN)
+          </a>
         </div>
-        <a href="./assets/portfolio.pdf" download="Alfino-Jauhar-SWE-Portfolio-EN.pdf" class="btn-pdf" data-pdf-link data-i18n="nav-pdf">
-          ↓ Download PDF (EN)
-        </a>
       </nav>
     </div>
   </header>
@@ -186,58 +200,96 @@
         </p>
 
         <div class="sub-label" data-i18n="lbl-arch">System Architecture</div>
-        <div class="arch-box">
-          <svg viewBox="0 0 760 205" width="760" height="205" role="img" aria-label="Ascending PC system architecture diagram">
-            <defs>
-              <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-                <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569" />
-              </marker>
-            </defs>
-            <!-- Row 1 -->
-            <rect x="16" y="42" width="142" height="50" rx="6" fill="#eff6ff" stroke="#1d4ed8" stroke-width="1.3" />
-            <text x="87" y="62" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">SvelteKit 2 UI</text>
-            <text x="87" y="78" text-anchor="middle" font-size="10" font-family="monospace" fill="#475569">Svelte 5 + Stores</text>
+        <div class="arch-box" data-arch-sim="ascending-pc">
+          <div class="arch-toolbar">
+            <div class="arch-toolbar-left">
+              <span class="arch-status-dot" aria-hidden="true"></span>
+              <span class="arch-sim-label">FLOW SIMULATOR</span>
+            </div>
+            <div class="arch-toolbar-controls">
+              <button type="button" class="arch-scenario-btn active" data-scenario="checkout" aria-pressed="true">Checkout &amp; Split</button>
+              <button type="button" class="arch-scenario-btn" data-scenario="webhook" aria-pressed="false">Webhook Verify</button>
+              <button type="button" class="arch-replay-btn" aria-label="Replay simulation">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg>
+                <span>Replay</span>
+              </button>
+            </div>
+          </div>
+          <div class="arch-stage">
+            <svg viewBox="0 0 760 205" width="760" height="205" role="img" aria-label="Ascending PC interactive system architecture diagram">
+              <defs>
+                <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                  <path d="M 0 1 L 10 5 L 0 9 z" fill="currentColor" />
+                </marker>
+              </defs>
+              <!-- Edges -->
+              <line class="arch-edge" data-edge="e-ui-api" x1="158" y1="67" x2="204" y2="67" stroke="#64748b" stroke-width="1.3" marker-end="url(#arrow)" />
+              <text class="arch-edge-label" x="181" y="59" text-anchor="middle" font-size="9.5" font-family="monospace">REST</text>
 
-            <rect x="206" y="42" width="142" height="50" rx="6" fill="#f8fafc" stroke="#0f172a" stroke-width="1.3" />
-            <text x="277" y="62" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">Laravel 12 API</text>
-            <text x="277" y="78" text-anchor="middle" font-size="10" font-family="monospace" fill="#475569">Sanctum + REST</text>
+              <path class="arch-edge" data-edge="e-ui-storage" d="M 87 92 L 87 163 L 204 163" fill="none" stroke="#64748b" stroke-width="1.2" stroke-dasharray="4 3" marker-end="url(#arrow)" />
+              <text class="arch-edge-label" x="142" y="156" text-anchor="middle" font-size="9" font-family="monospace">Multipart</text>
 
-            <rect x="396" y="42" width="150" height="50" rx="6" fill="#ecfdf5" stroke="#047857" stroke-width="1.3" />
-            <text x="471" y="62" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">PostgreSQL</text>
-            <text x="471" y="78" text-anchor="middle" font-size="10" font-family="monospace" fill="#475569">12 Migrations / ORM</text>
+              <line class="arch-edge" data-edge="e-api-db" x1="348" y1="67" x2="394" y2="67" stroke="#64748b" stroke-width="1.3" marker-end="url(#arrow)" />
+              <text class="arch-edge-label" x="371" y="59" text-anchor="middle" font-size="9" font-family="monospace">Eloquent</text>
 
-            <rect x="594" y="42" width="148" height="50" rx="6" fill="#eff6ff" stroke="#1d4ed8" stroke-width="1.3" />
-            <text x="668" y="62" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">Midtrans Snap</text>
-            <text x="668" y="78" text-anchor="middle" font-size="10" font-family="monospace" fill="#475569">Payment Gateway</text>
+              <path class="arch-edge" data-edge="e-api-midtrans" d="M 277 42 Q 471 2 668 40" fill="none" stroke="#64748b" stroke-width="1.3" marker-end="url(#arrow)" />
+              <text class="arch-edge-label" x="471" y="18" text-anchor="middle" font-size="9.5" font-family="monospace">Snap Token</text>
 
-            <!-- Row 2 -->
-            <rect x="206" y="138" width="142" height="50" rx="6" fill="#ecfdf5" stroke="#047857" stroke-width="1.3" />
-            <text x="277" y="158" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">Public Storage</text>
-            <text x="277" y="174" text-anchor="middle" font-size="10" font-family="monospace" fill="#475569">Product Images</text>
+              <path class="arch-edge" data-edge="e-midtrans-webhook" d="M 668 92 L 668 163 L 548 163" fill="none" stroke="#64748b" stroke-width="1.3" marker-end="url(#arrow)" />
+              <text class="arch-edge-label" x="612" y="156" text-anchor="middle" font-size="9.5" font-family="monospace">POST</text>
 
-            <rect x="396" y="138" width="150" height="50" rx="6" fill="#f8fafc" stroke="#0f172a" stroke-width="1.3" />
-            <text x="471" y="158" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">Webhook Route</text>
-            <text x="471" y="174" text-anchor="middle" font-size="10" font-family="monospace" fill="#475569">SHA-512 Verify</text>
+              <line class="arch-edge" data-edge="e-webhook-db" x1="471" y1="138" x2="471" y2="94" stroke="#64748b" stroke-width="1.3" marker-end="url(#arrow)" />
+              <text class="arch-edge-label" x="478" y="119" text-anchor="start" font-size="9.5" font-family="monospace">Sync</text>
 
-            <!-- Edges -->
-            <line x1="158" y1="67" x2="204" y2="67" stroke="#475569" stroke-width="1.3" marker-end="url(#arrow)" />
-            <text x="181" y="59" text-anchor="middle" font-size="9.5" font-family="monospace" fill="#475569">REST</text>
+              <!-- Nodes Row 1 -->
+              <g class="arch-node" data-node="ui" data-kind="accent">
+                <rect x="16" y="42" width="142" height="50" rx="6" />
+                <text class="node-title" x="87" y="62" text-anchor="middle" font-size="12" font-weight="700">SvelteKit 2 UI</text>
+                <text class="node-sub" x="87" y="78" text-anchor="middle" font-size="10" font-family="monospace">Svelte 5 + Stores</text>
+              </g>
 
-            <path d="M 87 92 L 87 163 L 204 163" fill="none" stroke="#475569" stroke-width="1.2" stroke-dasharray="4 3" marker-end="url(#arrow)" />
-            <text x="142" y="156" text-anchor="middle" font-size="9" font-family="monospace" fill="#475569">Multipart</text>
+              <g class="arch-node" data-node="api">
+                <rect x="206" y="42" width="142" height="50" rx="6" />
+                <text class="node-title" x="277" y="62" text-anchor="middle" font-size="12" font-weight="700">Laravel 12 API</text>
+                <text class="node-sub" x="277" y="78" text-anchor="middle" font-size="10" font-family="monospace">Sanctum + REST</text>
+              </g>
 
-            <line x1="348" y1="67" x2="394" y2="67" stroke="#475569" stroke-width="1.3" marker-end="url(#arrow)" />
-            <text x="371" y="59" text-anchor="middle" font-size="9" font-family="monospace" fill="#475569">Eloquent</text>
+              <g class="arch-node" data-node="db" data-kind="green">
+                <rect x="396" y="42" width="150" height="50" rx="6" />
+                <text class="node-title" x="471" y="62" text-anchor="middle" font-size="12" font-weight="700">PostgreSQL</text>
+                <text class="node-sub" x="471" y="78" text-anchor="middle" font-size="10" font-family="monospace">12 Migrations / ORM</text>
+              </g>
 
-            <path d="M 277 42 Q 471 2 668 40" fill="none" stroke="#475569" stroke-width="1.3" marker-end="url(#arrow)" />
-            <text x="471" y="18" text-anchor="middle" font-size="9.5" font-family="monospace" fill="#475569">Snap Token</text>
+              <g class="arch-node" data-node="midtrans" data-kind="accent">
+                <rect x="594" y="42" width="148" height="50" rx="6" />
+                <text class="node-title" x="668" y="62" text-anchor="middle" font-size="12" font-weight="700">Midtrans Snap</text>
+                <text class="node-sub" x="668" y="78" text-anchor="middle" font-size="10" font-family="monospace">Payment Gateway</text>
+              </g>
 
-            <path d="M 668 92 L 668 163 L 548 163" fill="none" stroke="#475569" stroke-width="1.3" marker-end="url(#arrow)" />
-            <text x="612" y="156" text-anchor="middle" font-size="9.5" font-family="monospace" fill="#475569">POST</text>
+              <!-- Nodes Row 2 -->
+              <g class="arch-node" data-node="storage" data-kind="green">
+                <rect x="206" y="138" width="142" height="50" rx="6" />
+                <text class="node-title" x="277" y="158" text-anchor="middle" font-size="12" font-weight="700">Public Storage</text>
+                <text class="node-sub" x="277" y="174" text-anchor="middle" font-size="10" font-family="monospace">Product Images</text>
+              </g>
 
-            <line x1="471" y1="138" x2="471" y2="94" stroke="#475569" stroke-width="1.3" marker-end="url(#arrow)" />
-            <text x="478" y="119" text-anchor="start" font-size="9.5" font-family="monospace" fill="#475569">Sync</text>
-          </svg>
+              <g class="arch-node" data-node="webhook">
+                <rect x="396" y="138" width="150" height="50" rx="6" />
+                <text class="node-title" x="471" y="158" text-anchor="middle" font-size="12" font-weight="700">Webhook Route</text>
+                <text class="node-sub" x="471" y="174" text-anchor="middle" font-size="10" font-family="monospace">SHA-512 Verify</text>
+              </g>
+            </svg>
+          </div>
+          <div class="arch-telemetry" data-tone="idle" aria-live="polite">
+            <div class="arch-tel-top">
+              <div class="arch-tel-meta">
+                <span class="arch-tel-badge">FLOW SIMULATOR</span>
+                <span class="arch-tel-payload" hidden></span>
+              </div>
+              <span class="arch-tel-hint">Click any node to inspect or run a scenario</span>
+            </div>
+            <p class="arch-tel-text">Click any node to inspect or run a scenario</p>
+          </div>
           <p class="arch-caption" data-i18n="cs1-caption">Figure 1.1 — SvelteKit storefront, Laravel Sanctum API, relational order splitting, and Midtrans Snap webhook flow.</p>
         </div>
 
@@ -332,63 +384,131 @@
         </p>
 
         <div class="sub-label" data-i18n="lbl-arch">System Architecture</div>
-        <div class="arch-box">
-          <svg viewBox="0 0 760 195" width="760" height="195" role="img" aria-label="Project ASCENDANCE system architecture diagram">
-            <!-- Left Clients -->
-            <rect x="16" y="20" width="142" height="48" rx="6" fill="#eff6ff" stroke="#1d4ed8" stroke-width="1.3" />
-            <text x="87" y="40" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">WebHID Tuner</text>
-            <text x="87" y="56" text-anchor="middle" font-size="10" font-family="monospace" fill="#475569">React + Vite App</text>
+        <div class="arch-box" data-arch-sim="ascendance">
+          <div class="arch-toolbar">
+            <div class="arch-toolbar-left">
+              <span class="arch-status-dot" aria-hidden="true"></span>
+              <span class="arch-sim-label">FLOW SIMULATOR</span>
+            </div>
+            <div class="arch-toolbar-controls">
+              <button type="button" class="arch-scenario-btn active" data-scenario="live-eq" aria-pressed="true">Live EQ Preview</button>
+              <button type="button" class="arch-scenario-btn" data-scenario="save-preset" aria-pressed="false">Save Preset (Android)</button>
+              <button type="button" class="arch-replay-btn" aria-label="Replay simulation">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg>
+                <span>Replay</span>
+              </button>
+            </div>
+          </div>
+          <div class="arch-stage">
+            <svg viewBox="0 0 760 195" width="760" height="195" role="img" aria-label="Project ASCENDANCE interactive system architecture diagram">
+              <defs>
+                <marker id="arrow-2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                  <path d="M 0 1 L 10 5 L 0 9 z" fill="currentColor" />
+                </marker>
+              </defs>
+              <!-- Edges -->
+              <line class="arch-edge" data-edge="e-webhid-usb" x1="160" y1="48" x2="208" y2="86" stroke="#64748b" stroke-width="1.3" marker-start="url(#arrow-2)" marker-end="url(#arrow-2)" />
+              <text class="arch-edge-label" x="184" y="56" text-anchor="middle" font-size="9" font-family="monospace">WebHID</text>
 
-            <rect x="16" y="124" width="142" height="48" rx="6" fill="#eff6ff" stroke="#1d4ed8" stroke-width="1.3" />
-            <text x="87" y="144" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">Android App</text>
-            <text x="87" y="160" text-anchor="middle" font-size="10" font-family="monospace" fill="#475569">Kotlin + Compose</text>
+              <line class="arch-edge" data-edge="e-android-usb" x1="160" y1="144" x2="208" y2="106" stroke="#64748b" stroke-width="1.3" marker-start="url(#arrow-2)" marker-end="url(#arrow-2)" />
+              <text class="arch-edge-label" x="184" y="142" text-anchor="middle" font-size="9" font-family="monospace">USB-C</text>
 
-            <!-- USB-C Composite -->
-            <rect x="210" y="72" width="142" height="48" rx="6" fill="#fef3c7" stroke="#d97706" stroke-width="1.3" />
-            <text x="281" y="92" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">USB-C Stack</text>
-            <text x="281" y="108" text-anchor="middle" font-size="10" font-family="monospace" fill="#475569">UAC1 + HID Ctrl</text>
+              <line class="arch-edge" data-edge="e-usb-core0" x1="352" y1="86" x2="404" y2="48" stroke="#64748b" stroke-width="1.3" marker-end="url(#arrow-2)" />
+              <text class="arch-edge-label" x="372" y="58" text-anchor="middle" font-size="9" font-family="monospace">HID</text>
 
-            <!-- ESP32 Cores -->
-            <rect x="406" y="20" width="142" height="48" rx="6" fill="#f8fafc" stroke="#0f172a" stroke-width="1.3" />
-            <text x="477" y="40" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">ESP32 Core 0</text>
-            <text x="477" y="56" text-anchor="middle" font-size="10" font-family="monospace" fill="#475569">OLED, FFT, HID</text>
+              <line class="arch-edge" data-edge="e-usb-core1" x1="352" y1="106" x2="404" y2="144" stroke="#64748b" stroke-width="1.3" marker-end="url(#arrow-2)" />
+              <text class="arch-edge-label" x="372" y="140" text-anchor="middle" font-size="9" font-family="monospace">PCM</text>
 
-            <rect x="406" y="124" width="142" height="48" rx="6" fill="#f8fafc" stroke="#0f172a" stroke-width="1.3" />
-            <text x="477" y="144" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">ESP32 Core 1</text>
-            <text x="477" y="160" text-anchor="middle" font-size="10" font-family="monospace" fill="#475569">10-Band DSP + I2S</text>
+              <line class="arch-edge" data-edge="e-core0-nvs" x1="548" y1="44" x2="600" y2="44" stroke="#64748b" stroke-width="1.3" marker-end="url(#arrow-2)" />
+              <text class="arch-edge-label" x="574" y="36" text-anchor="middle" font-size="9" font-family="monospace">Save</text>
 
-            <!-- Storage & DAC -->
-            <rect x="602" y="20" width="142" height="48" rx="6" fill="#ecfdf5" stroke="#047857" stroke-width="1.3" />
-            <text x="673" y="40" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">Flash NVS</text>
-            <text x="673" y="56" text-anchor="middle" font-size="10" font-family="monospace" fill="#475569">8 User Presets</text>
+              <line class="arch-edge" data-edge="e-core0-core1" x1="477" y1="68" x2="477" y2="122" stroke="#64748b" stroke-width="1.3" marker-end="url(#arrow-2)" />
+              <text class="arch-edge-label" x="484" y="99" text-anchor="start" font-size="9" font-family="monospace">Xfade</text>
 
-            <rect x="602" y="124" width="142" height="48" rx="6" fill="#ecfdf5" stroke="#047857" stroke-width="1.3" />
-            <text x="673" y="144" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">PCM5102A DAC</text>
-            <text x="673" y="160" text-anchor="middle" font-size="10" font-family="monospace" fill="#475569">TDA1308 Amp</text>
+              <line class="arch-edge" data-edge="e-core1-dac" x1="548" y1="148" x2="600" y2="148" stroke="#64748b" stroke-width="1.3" marker-end="url(#arrow-2)" />
+              <text class="arch-edge-label" x="574" y="140" text-anchor="middle" font-size="9" font-family="monospace">I2S</text>
 
-            <!-- Edges -->
-            <line x1="160" y1="48" x2="208" y2="86" stroke="#475569" stroke-width="1.3" marker-start="url(#arrow)" marker-end="url(#arrow)" />
-            <text x="184" y="56" text-anchor="middle" font-size="9" font-family="monospace" fill="#475569">WebHID</text>
+              <!-- Nodes -->
+              <g class="arch-node" data-node="webhid" data-kind="accent">
+                <rect x="16" y="20" width="142" height="48" rx="6" />
+                <text class="node-title" x="87" y="40" text-anchor="middle" font-size="12" font-weight="700">WebHID Tuner</text>
+                <text class="node-sub" x="87" y="56" text-anchor="middle" font-size="10" font-family="monospace">React + Vite App</text>
+              </g>
 
-            <line x1="160" y1="144" x2="208" y2="106" stroke="#475569" stroke-width="1.3" marker-start="url(#arrow)" marker-end="url(#arrow)" />
-            <text x="184" y="142" text-anchor="middle" font-size="9" font-family="monospace" fill="#475569">USB-C</text>
+              <g class="arch-node" data-node="android" data-kind="accent">
+                <rect x="16" y="124" width="142" height="48" rx="6" />
+                <text class="node-title" x="87" y="144" text-anchor="middle" font-size="12" font-weight="700">Android App</text>
+                <text class="node-sub" x="87" y="160" text-anchor="middle" font-size="10" font-family="monospace">Kotlin + Compose</text>
+              </g>
 
-            <line x1="352" y1="86" x2="404" y2="48" stroke="#475569" stroke-width="1.3" marker-end="url(#arrow)" />
-            <text x="372" y="58" text-anchor="middle" font-size="9" font-family="monospace" fill="#475569">HID</text>
+              <g class="arch-node" data-node="usbc" data-kind="amber">
+                <rect x="210" y="72" width="142" height="48" rx="6" />
+                <text class="node-title" x="281" y="92" text-anchor="middle" font-size="12" font-weight="700">USB-C Stack</text>
+                <text class="node-sub" x="281" y="108" text-anchor="middle" font-size="10" font-family="monospace">UAC1 + HID Ctrl</text>
+              </g>
 
-            <line x1="352" y1="106" x2="404" y2="144" stroke="#475569" stroke-width="1.3" marker-end="url(#arrow)" />
-            <text x="372" y="140" text-anchor="middle" font-size="9" font-family="monospace" fill="#475569">PCM</text>
+              <g class="arch-node" data-node="core0">
+                <rect x="406" y="20" width="142" height="48" rx="6" />
+                <text class="node-title" x="477" y="40" text-anchor="middle" font-size="12" font-weight="700">ESP32 Core 0</text>
+                <text class="node-sub" x="477" y="56" text-anchor="middle" font-size="10" font-family="monospace">OLED, FFT, HID</text>
+              </g>
 
-            <line x1="548" y1="44" x2="600" y2="44" stroke="#475569" stroke-width="1.3" marker-end="url(#arrow)" />
-            <text x="574" y="36" text-anchor="middle" font-size="9" font-family="monospace" fill="#475569">Save</text>
+              <g class="arch-node" data-node="core1">
+                <rect x="406" y="124" width="142" height="48" rx="6" />
+                <text class="node-title" x="477" y="144" text-anchor="middle" font-size="12" font-weight="700">ESP32 Core 1</text>
+                <text class="node-sub" x="477" y="160" text-anchor="middle" font-size="10" font-family="monospace">10-Band DSP + I2S</text>
+              </g>
 
-            <line x1="477" y1="68" x2="477" y2="122" stroke="#475569" stroke-width="1.3" marker-end="url(#arrow)" />
-            <text x="484" y="99" text-anchor="start" font-size="9" font-family="monospace" fill="#475569">Xfade</text>
+              <g class="arch-node" data-node="nvs" data-kind="green">
+                <rect x="602" y="20" width="142" height="48" rx="6" />
+                <text class="node-title" x="673" y="40" text-anchor="middle" font-size="12" font-weight="700">Flash NVS</text>
+                <text class="node-sub" x="673" y="56" text-anchor="middle" font-size="10" font-family="monospace">8 User Presets</text>
+              </g>
 
-            <line x1="548" y1="148" x2="600" y2="148" stroke="#475569" stroke-width="1.3" marker-end="url(#arrow)" />
-            <text x="574" y="140" text-anchor="middle" font-size="9" font-family="monospace" fill="#475569">I2S</text>
-          </svg>
+              <g class="arch-node" data-node="dac" data-kind="green">
+                <rect x="602" y="124" width="142" height="48" rx="6" />
+                <text class="node-title" x="673" y="144" text-anchor="middle" font-size="12" font-weight="700">PCM5102A DAC</text>
+                <text class="node-sub" x="673" y="160" text-anchor="middle" font-size="10" font-family="monospace">TDA1308 Amp</text>
+              </g>
+            </svg>
+          </div>
+          <div class="arch-telemetry" data-tone="idle" aria-live="polite">
+            <div class="arch-tel-top">
+              <div class="arch-tel-meta">
+                <span class="arch-tel-badge">FLOW SIMULATOR</span>
+                <span class="arch-tel-payload" hidden></span>
+              </div>
+              <span class="arch-tel-hint">Click any node to inspect or run a scenario</span>
+            </div>
+            <p class="arch-tel-text">Click any node to inspect or run a scenario</p>
+          </div>
           <p class="arch-caption" data-i18n="cs2-caption">Figure 2.1 — Cross-platform WebHID &amp; Android USB-C control planes coupled to dual-core ESP32-S3 DSP firmware.</p>
+        </div>
+
+        <!-- Live 10-Band Parametric EQ Mini-Tuner -->
+        <div class="eq-card" id="ascendance-eq">
+          <div class="eq-header">
+            <span class="eq-title">LIVE DSP MINI-TUNER · 10-BAND PARAMETRIC EQ</span>
+            <div class="eq-controls">
+              <button type="button" class="eq-preset-btn" data-preset="flat" aria-pressed="false">Flat</button>
+              <button type="button" class="eq-preset-btn active" data-preset="harman" aria-pressed="true">Harman</button>
+              <button type="button" class="eq-preset-btn" data-preset="vshape" aria-pressed="false">V-Shape</button>
+              <button type="button" class="eq-preset-btn" data-preset="subbass" aria-pressed="false">Sub-Bass</button>
+              <button type="button" class="eq-audio-btn" aria-pressed="false">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/></svg>
+                <span>Audio Preview: Off</span>
+              </button>
+              <button type="button" class="eq-reset-btn">Reset</button>
+            </div>
+          </div>
+          <div class="eq-canvas-wrap">
+            <canvas class="eq-canvas" tabindex="0" role="slider" aria-label="Interactive 10-band parametric EQ curve. Drag band handles or use arrow keys."></canvas>
+          </div>
+          <div class="eq-footer">
+            <span class="eq-readout">BAND 2 · 62 Hz · +3.8 dB · Q 1.4</span>
+            <span class="eq-hint">Drag any band handle or use Up/Down arrows when focused</span>
+            <span class="eq-specs">24-bit / 48 kHz · float64 sub-bass (&lt;120 Hz) · esp-dsp SIMD · True-Peak -0.5 dBFS</span>
+          </div>
         </div>
 
         <div class="metrics-grid">
@@ -480,50 +600,93 @@
         </p>
 
         <div class="sub-label" data-i18n="lbl-arch">System Architecture</div>
-        <div class="arch-box">
-          <svg viewBox="0 0 760 200" width="760" height="200" role="img" aria-label="W.A.S.T.E. system architecture diagram">
-            <!-- Row 1 -->
-            <rect x="16" y="24" width="142" height="50" rx="6" fill="#eff6ff" stroke="#1d4ed8" stroke-width="1.3" />
-            <text x="87" y="44" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">Sensors &amp; Servo</text>
-            <text x="87" y="60" text-anchor="middle" font-size="10" font-family="monospace" fill="#475569">PIR, HC-SR04, SG90</text>
+        <div class="arch-box" data-arch-sim="waste">
+          <div class="arch-toolbar">
+            <div class="arch-toolbar-left">
+              <span class="arch-status-dot" aria-hidden="true"></span>
+              <span class="arch-sim-label">FLOW SIMULATOR</span>
+            </div>
+            <div class="arch-toolbar-controls">
+              <button type="button" class="arch-scenario-btn active" data-scenario="mqtt-online" aria-pressed="true">MQTT Online</button>
+              <button type="button" class="arch-scenario-btn" data-scenario="failover" aria-pressed="false">Wi-Fi Drop -&gt; Failover</button>
+              <button type="button" class="arch-replay-btn" aria-label="Replay simulation">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg>
+                <span>Replay</span>
+              </button>
+            </div>
+          </div>
+          <div class="arch-stage">
+            <svg viewBox="0 0 760 200" width="760" height="200" role="img" aria-label="W.A.S.T.E. interactive system architecture diagram">
+              <defs>
+                <marker id="arrow-3" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                  <path d="M 0 1 L 10 5 L 0 9 z" fill="currentColor" />
+                </marker>
+              </defs>
+              <!-- Edges -->
+              <line class="arch-edge" data-edge="e-sens-core0" x1="158" y1="49" x2="204" y2="49" stroke="#64748b" stroke-width="1.3" marker-end="url(#arrow-3)" />
+              <text class="arch-edge-label" x="181" y="41" text-anchor="middle" font-size="9" font-family="monospace">ISR/PWM</text>
 
-            <rect x="206" y="24" width="144" height="50" rx="6" fill="#f8fafc" stroke="#0f172a" stroke-width="1.3" />
-            <text x="278" y="44" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">Core 0 FSM</text>
-            <text x="278" y="60" text-anchor="middle" font-size="10" font-family="monospace" fill="#475569">5-Ping Median Filter</text>
+              <line class="arch-edge" data-edge="e-core0-net" x1="350" y1="49" x2="396" y2="49" stroke="#64748b" stroke-width="1.3" marker-end="url(#arrow-3)" />
+              <text class="arch-edge-label" x="373" y="41" text-anchor="middle" font-size="9" font-family="monospace">JSON</text>
 
-            <rect x="398" y="24" width="146" height="50" rx="6" fill="#fef3c7" stroke="#d97706" stroke-width="1.3" />
-            <text x="471" y="44" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">Net Manager</text>
-            <text x="471" y="60" text-anchor="middle" font-size="10" font-family="monospace" fill="#475569">MQTT + NimBLE</text>
+              <line class="arch-edge" data-edge="e-net-flutter" x1="546" y1="49" x2="592" y2="49" stroke="#64748b" stroke-width="1.3" marker-start="url(#arrow-3)" marker-end="url(#arrow-3)" />
+              <text class="arch-edge-label" x="569" y="41" text-anchor="middle" font-size="9" font-family="monospace">MQTT/BLE</text>
 
-            <rect x="594" y="24" width="148" height="50" rx="6" fill="#eff6ff" stroke="#1d4ed8" stroke-width="1.3" />
-            <text x="668" y="44" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">Flutter App</text>
-            <text x="668" y="60" text-anchor="middle" font-size="10" font-family="monospace" fill="#475569">Dashboard &amp; Control</text>
+              <line class="arch-edge" data-edge="e-core0-oled" x1="278" y1="74" x2="278" y2="126" stroke="#64748b" stroke-width="1.2" stroke-dasharray="4 3" marker-end="url(#arrow-3)" />
+              <text class="arch-edge-label" x="285" y="104" text-anchor="start" font-size="9" font-family="monospace">HUD State</text>
 
-            <!-- Row 2 -->
-            <rect x="206" y="128" width="144" height="50" rx="6" fill="#f8fafc" stroke="#0f172a" stroke-width="1.3" />
-            <text x="278" y="148" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">Core 1 OLED</text>
-            <text x="278" y="164" text-anchor="middle" font-size="10" font-family="monospace" fill="#475569">400kHz I2C, 85-Frame</text>
+              <line class="arch-edge" data-edge="e-net-psram" x1="471" y1="76" x2="471" y2="126" stroke="#64748b" stroke-width="1.3" marker-start="url(#arrow-3)" marker-end="url(#arrow-3)" />
+              <text class="arch-edge-label" x="478" y="104" text-anchor="start" font-size="9" font-family="monospace">Offline Queue</text>
 
-            <rect x="398" y="128" width="146" height="50" rx="6" fill="#ecfdf5" stroke="#047857" stroke-width="1.3" />
-            <text x="471" y="148" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">8MB PSRAM</text>
-            <text x="471" y="164" text-anchor="middle" font-size="10" font-family="monospace" fill="#475569">256-Slot Ring Buffer</text>
+              <!-- Nodes Row 1 -->
+              <g class="arch-node" data-node="sensors" data-kind="accent">
+                <rect x="16" y="24" width="142" height="50" rx="6" />
+                <text class="node-title" x="87" y="44" text-anchor="middle" font-size="12" font-weight="700">Sensors &amp; Servo</text>
+                <text class="node-sub" x="87" y="60" text-anchor="middle" font-size="10" font-family="monospace">PIR, HC-SR04, SG90</text>
+              </g>
 
-            <!-- Edges -->
-            <line x1="158" y1="49" x2="204" y2="49" stroke="#475569" stroke-width="1.3" marker-end="url(#arrow)" />
-            <text x="181" y="41" text-anchor="middle" font-size="9" font-family="monospace" fill="#475569">ISR/PWM</text>
+              <g class="arch-node" data-node="core0">
+                <rect x="206" y="24" width="144" height="50" rx="6" />
+                <text class="node-title" x="278" y="44" text-anchor="middle" font-size="12" font-weight="700">Core 0 FSM</text>
+                <text class="node-sub" x="278" y="60" text-anchor="middle" font-size="10" font-family="monospace">5-Ping Median Filter</text>
+              </g>
 
-            <line x1="350" y1="49" x2="396" y2="49" stroke="#475569" stroke-width="1.3" marker-end="url(#arrow)" />
-            <text x="373" y="41" text-anchor="middle" font-size="9" font-family="monospace" fill="#475569">JSON</text>
+              <g class="arch-node" data-node="net" data-kind="amber">
+                <rect x="398" y="24" width="146" height="50" rx="6" />
+                <text class="node-title" x="471" y="44" text-anchor="middle" font-size="12" font-weight="700">Net Manager</text>
+                <text class="node-sub" x="471" y="60" text-anchor="middle" font-size="10" font-family="monospace">MQTT + NimBLE</text>
+              </g>
 
-            <line x1="546" y1="49" x2="592" y2="49" stroke="#475569" stroke-width="1.3" marker-start="url(#arrow)" marker-end="url(#arrow)" />
-            <text x="569" y="41" text-anchor="middle" font-size="9" font-family="monospace" fill="#475569">MQTT/BLE</text>
+              <g class="arch-node" data-node="flutter" data-kind="accent">
+                <rect x="594" y="24" width="148" height="50" rx="6" />
+                <text class="node-title" x="668" y="44" text-anchor="middle" font-size="12" font-weight="700">Flutter App</text>
+                <text class="node-sub" x="668" y="60" text-anchor="middle" font-size="10" font-family="monospace">Dashboard &amp; Control</text>
+              </g>
 
-            <line x1="278" y1="74" x2="278" y2="126" stroke="#475569" stroke-width="1.2" stroke-dasharray="4 3" marker-end="url(#arrow)" />
-            <text x="285" y="104" text-anchor="start" font-size="9" font-family="monospace" fill="#475569">HUD State</text>
+              <!-- Nodes Row 2 -->
+              <g class="arch-node" data-node="oled">
+                <rect x="206" y="128" width="144" height="50" rx="6" />
+                <text class="node-title" x="278" y="148" text-anchor="middle" font-size="12" font-weight="700">Core 1 OLED</text>
+                <text class="node-sub" x="278" y="164" text-anchor="middle" font-size="10" font-family="monospace">400kHz I2C, 85-Frame</text>
+              </g>
 
-            <line x1="471" y1="76" x2="471" y2="126" stroke="#475569" stroke-width="1.3" marker-start="url(#arrow)" marker-end="url(#arrow)" />
-            <text x="478" y="104" text-anchor="start" font-size="9" font-family="monospace" fill="#475569">Offline Queue</text>
-          </svg>
+              <g class="arch-node" data-node="psram" data-kind="green">
+                <rect x="398" y="128" width="146" height="50" rx="6" />
+                <text class="node-title" x="471" y="148" text-anchor="middle" font-size="12" font-weight="700">8MB PSRAM</text>
+                <text class="node-sub" x="471" y="164" text-anchor="middle" font-size="10" font-family="monospace">256-Slot Ring Buffer</text>
+              </g>
+            </svg>
+          </div>
+          <div class="arch-telemetry" data-tone="idle" aria-live="polite">
+            <div class="arch-tel-top">
+              <div class="arch-tel-meta">
+                <span class="arch-tel-badge">FLOW SIMULATOR</span>
+                <span class="arch-tel-payload" hidden></span>
+              </div>
+              <span class="arch-tel-hint">Click any node to inspect or run a scenario</span>
+            </div>
+            <p class="arch-tel-text">Click any node to inspect or run a scenario</p>
+          </div>
           <p class="arch-caption" data-i18n="cs3-caption">Figure 3.1 — Dual-core sensor FSM, 256-slot PSRAM offline ring buffer, and dual-transport MQTT/BLE Flutter sync.</p>
         </div>
 
@@ -699,7 +862,22 @@
     </footer>
   </main>
 
-  <script src="./i18n.js"></script>
-  <script src="./script.js"></script>
+  <!-- Command Palette Modal (Cmd+K / Ctrl+K) -->
+  <div id="cmdk-backdrop" class="cmdk-backdrop" hidden>
+    <div class="cmdk-dialog" role="dialog" aria-modal="true" aria-label="Command palette">
+      <div class="cmdk-head">
+        <label for="cmdk-input" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);">Search portfolio commands</label>
+        <input id="cmdk-input" class="cmdk-input" type="search" autocomplete="off" spellcheck="false" placeholder="Jump to section, filter projects, toggle theme..." />
+        <button type="button" id="cmdk-close" class="cmdk-close" aria-label="Close command palette">ESC</button>
+      </div>
+      <div id="cmdk-list" class="cmdk-list" role="listbox" aria-label="Available commands"></div>
+    </div>
+  </div>
+
+  <script src="./i18n.js" defer></script>
+  <script src="./arch-sim.js" defer></script>
+  <script src="./eq-tuner.js" defer></script>
+  <script src="./cmd-palette.js" defer></script>
+  <script src="./script.js" defer></script>
 </body>
 </html>
